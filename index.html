@@ -112,6 +112,7 @@ var SITE_URL="https://claude.ai/artifact/5fjmTnpDD2Px4WuxEVyTvq"; // حطي هو
  function openLb(i){var p=P[i];if(!p)return;lb.innerHTML='';var im=new Image();im.src=p.src;lb.appendChild(im);lb.className='lb on'}
  lb.onclick=function(){lb.className='lb'};
  layout();play();
+ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 })();
 </script>

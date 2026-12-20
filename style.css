@@ -16,10 +16,10 @@ main{overflow-x:clip;max-width:520px;margin:0 auto;padding:28px 18px 60px}
 @keyframes pop{from{opacity:0;transform:translateY(40px) scale(.9)}}
 .lens{width:74px;height:74px;margin:0 auto 14px;animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-h1{font-size:2.1rem;font-weight:800;background:linear-gradient(90deg,#c4ffdf,#f0ffc2,#a6ffe3,#c4ffdf);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(0,230,118,.45));animation:shine 5s linear infinite}
+h1{font-size:2.4rem;font-weight:800;color:#2bff95;text-shadow:0 2px 0 rgba(0,35,18,.85),0 0 24px rgba(0,230,118,.5)}
 @keyframes shine{to{background-position:300% 0}}
-.job{font-size:1.4rem;font-weight:800;color:var(--ink);margin-top:6px;letter-spacing:.5px}
-.sub{color:var(--mute);margin-top:6px;font-size:.92rem}
+.job{font-size:1.4rem;font-weight:800;color:#35d884;margin-top:6px;letter-spacing:.5px}
+.sub{color:#7fd9a6;margin-top:6px;font-size:.95rem}
 .qrwrap{position:relative;width:230px;height:230px;margin:22px auto 18px;border-radius:26px}
 .qrwrap::before{content:"";position:absolute;inset:0;border-radius:26px;background:conic-gradient(from 0deg,var(--g1),transparent 30%,var(--g2),transparent 65%,var(--g1));animation:spin 4s linear infinite}
 .qrwrap>div{position:absolute;inset:4px;border-radius:22px;background:#f4fff8;display:grid;place-items:center;overflow:hidden}
